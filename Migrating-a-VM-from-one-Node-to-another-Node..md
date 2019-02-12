@@ -1,0 +1,1 @@
+This page describes the steps on migrating a VM from one node to another node.
