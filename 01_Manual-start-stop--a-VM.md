@@ -1,0 +1,1 @@
+When things are not managed via Rio, then switch to manual mode.
