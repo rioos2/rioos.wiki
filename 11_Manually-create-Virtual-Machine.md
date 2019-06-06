@@ -1,6 +1,11 @@
+
+# Prerequisites
+
+Download [context.iso](https://github.com/rioadvancement/rioos/raw/master/rioos/vm_config/context.iso) and sample.xml file
+
 There are 4 steps to create VM manually.
 
-Refer asciicast videos
+Refer Videos to launch VM
 
 *Step -1*
 https://asciinema.org/a/q5qibOb5oC9C0KOYB11KSrCO1
