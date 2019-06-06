@@ -1,7 +1,7 @@
 
 # Prerequisites
 
-Download [context.iso](https://github.com/rioadvancement/rioos/raw/master/rioos/vm_config/context.iso) and sample.xml file
+Download [context.iso](https://github.com/rioadvancement/rioos/raw/master/rioos/vm_config/context.iso) and [sample.xml](https://raw.githubusercontent.com/rioadvancement/rioos/master/rioos/vm_config/sample.xml) file
 
 There are 4 steps to create VM manually.
 
