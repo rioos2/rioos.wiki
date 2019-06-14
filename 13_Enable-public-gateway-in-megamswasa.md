@@ -1,4 +1,4 @@
-To check public gateway is disabled 
+# To check public gateway is disabled 
 
 `route -n`
 
