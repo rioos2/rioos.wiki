@@ -2,7 +2,7 @@
 
 Refer video to manually attach disk to VMs
 
-https://drive.google.com/file/d/14GGU1hn-jYpNKS2noN9tRXm40C6Etj_2/view?usp=sharing
+https://drive.google.com/file/d/14D3QceBgHjIhT7GlhrbYUuUlmCgSkVFo/view?usp=sharing
 
 Disk section
 
